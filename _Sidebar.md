@@ -15,42 +15,42 @@
       </a>
     </li>
     <li>
-      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-27%EC%9D%BC">
         1월 30일
       </a>
     </li>
     <li>
-      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-27%EC%9D%BC">
         1월 31일
       </a>
     </li>
     <li>
-      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-27%EC%9D%BC">
         2월 1일
       </a>
     </li>
     <li>
-      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-27%EC%9D%BC">
         2월 2일
       </a>
     </li>
     <li>
-      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-27%EC%9D%BC">
         2월 3일
       </a>
     </li>
     <li>
-      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-27%EC%9D%BC">
         2월 6일
       </a>
     </li>
     <li>
-      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-27%EC%9D%BC">
         2월 7일
       </a>
     </li>
     <li>
-      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-27%EC%9D%BC">
         2월 8일
       </a>
     </li>
@@ -65,7 +65,7 @@
       </a>
     </li>
     <li>
-      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      <a href="https://github.com/likelion-js-project4/tving/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98">
         Week2
       </a>
     </li>
@@ -80,7 +80,7 @@
       </a>
     </li>
     <li>
-      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      <a href="https://github.com/likelion-js-project4/tving/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0">
         Week2
       </a>
     </li>
