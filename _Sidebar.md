@@ -10,7 +10,7 @@
   <summary>😀데일리 스크럼</summary>
   <ul>
     <li>
-      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-27%EC%9D%BC">
         1월 27일
       </a>
     </li>
