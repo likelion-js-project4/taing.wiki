@@ -1,0 +1,107 @@
+<h1><a href="https://github.com/likelion-js-project4/tving/wiki">Home</a></h1>
+<h1>
+  <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+    Product Backlog
+  </a>
+</h1>
+
+<h1>Progress</h1>
+<details>
+  <summary>😀데일리 스크럼</summary>
+  <ul>
+    <li>
+      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+        1월 27일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+        1월 30일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+        1월 31일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+        2월 1일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+        2월 2일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+        2월 3일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+        2월 6일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+        2월 7일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+        2월 8일
+      </a>
+    </li>
+  </ul>
+</details>
+<details>
+  <summary>✍주간 스프린트 회의</summary>
+  <ul>
+    <li>
+      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+        Week1
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+        Week2
+      </a>
+    </li>
+  </ul>
+</details>
+<details>
+  <summary>🤦‍♂️주간 스프린트 회고</summary>
+  <ul>
+    <li>
+      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+        Week1
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+        Week2
+      </a>
+    </li>
+  </ul>
+</details>
+
+<h1>📚Ground Rule</h1>
+<ul>
+  <li>
+    <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      git commit 컨벤션
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      git branch 전략
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/orgs/likelion-js-project4/projects/1">
+      코딩 컨벤션
+    </a>
+  </li>
+</ul>
