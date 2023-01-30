@@ -6,7 +6,7 @@ Vanilla 프로젝트의 진행 과정을 기록으로 남기는 공간입니다.
 
 |[김강철(cf9874)](https://github.com/cf9874)|[장세민(semin99)](https://github.com/semin99)|[조윤호(dydgh142)](https://github.com/dydgh142)|[최예송(to06109)](https://github.com/to06109)|[황혜인(hwanghaein)](https://github.com/hwanghaein)|
 |------|---|---|---|---|
-|사진1|사진2|사진3|<img src="https://user-images.githubusercontent.com/69625013/215288901-df0a18e7-9553-4911-be9e-823df1cdbdd9.jpg" width="200" height="200"/>|사진4|
+|사진1|사진2|<img src="https://github.com/dydgh142.png" width="200">|<img src="https://user-images.githubusercontent.com/69625013/215288901-df0a18e7-9553-4911-be9e-823df1cdbdd9.jpg" width="200" height="200"/>|사진4|
 
 ## 프로젝트 목표
 
