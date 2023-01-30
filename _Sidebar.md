@@ -15,7 +15,7 @@
       </a>
     </li>
     <li>
-      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-27%EC%9D%BC">
+      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-30%EC%9D%BC">
         1월 30일
       </a>
     </li>
