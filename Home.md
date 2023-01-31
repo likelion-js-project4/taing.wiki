@@ -31,7 +31,7 @@ TYING 프로젝트는 2023년 1월 27일 ~ 2023년 2월 8일까지의 기간동�
 |8|9|10|11|12|13|14|
 |15|16|17|18|19|20|21|
 |22|23|24|25|26|[27](https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-27%EC%9D%BC)|28|
-|29|[30](https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-30%EC%9D%BC)|31|||||
+|29|[30](https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-30%EC%9D%BC)|[31](https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-31%EC%9D%BC)|||||
 
 ### 2월
 |일|월|화|수|목|금|토|
