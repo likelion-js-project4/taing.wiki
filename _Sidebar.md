@@ -65,7 +65,7 @@
       </a>
     </li>
     <li>
-      <a href="https://github.com/likelion-js-project4/tving/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98">
+      <a href="https://github.com/likelion-js-project4/taing/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98">
         Week2
       </a>
     </li>
