@@ -52,4 +52,4 @@ TYING 프로젝트는 2023년 1월 27일 ~ 2023년 2월 8일까지의 기간동�
 ## 주간 스프린트 회고
 |week1|week2|
 |------|---|
-|[1월 30일 - 2월 3일](https://github.com/likelion-js-project4/tving/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|2월 6일 - 2월 8일|
+|[1월 30일 - 2월 3일](https://github.com/likelion-js-project4/tving/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[2월 6일 - 2월 8일](https://github.com/likelion-js-project4/taing/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|
