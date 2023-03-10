@@ -1,4 +1,5 @@
-<img src=https://blog.kakaocdn.net/dn/c5yaqz/btqXXVBqHvp/SEBAeKYrkouV6xZGcWDa9k/img.webp />
+<img src=https://blog.kakaocdn.net/dn/c5yaqz/btqXXVBqHvp/SEBAeKYrkouV6xZGcWDa9k/img.webp width="200" />
+
 
 TYING 클론코딩 프로젝트에 오신 것을 환영합니다 🤗
 
